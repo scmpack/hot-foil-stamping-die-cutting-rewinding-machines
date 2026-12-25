@@ -7,16 +7,14 @@
 
 Choose equipment by the material you feed and the product you want to finish. SCM makes equipment for flexible-packaging webs, finished pouches and gift-wrap paper rolls.
 
-<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Inside SCM: factory and finishing applications" width="760"></a>
-
-[See factory footage · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
-
 ## Which machine fits your process?
 
-- **TJM1000** · [Need roll-to-roll hot foil stamping or window cutting for flexible packaging?](docs/tjm1000.en.md)
-- **MQ630** · [Need to die-cut a shaped pouch after bag making?](docs/mq630.en.md)
-- **TJQ1200** · [Need hot foil stamping or embossing for gift-wrap paper?](docs/tjq1200.en.md)
-- **FJ/FJS1050** · [Need to rewind and wrap retail rolls of gift-wrap paper?](docs/fj-fjs1050.en.md)
+- **TJM1000** · [Need roll-to-roll hot foil stamping or window cutting for flexible packaging?](#scm-tjm1000)
+- **MQ630** · [Need to die-cut a shaped pouch after bag making?](#scm-mq630)
+- **TJQ1200** · [Need hot foil stamping or embossing for gift-wrap paper?](#scm-tjq1200)
+- **FJ/FJS1050** · [Need to rewind and wrap retail rolls of gift-wrap paper?](#scm-fj-fjs1050)
+
+<a name="scm-tjm1000"></a>
 
 ### TJM1000 Roll-to-Roll Hot Foil Stamping Machine
 
@@ -28,6 +26,8 @@ See foil and window cutting on a roll-fed web. Downstream lamination forms the c
 
 [Watch on YouTube · 0:45](https://www.youtube.com/watch?v=GH36h2Ll37M) · [Machine details and specifications](docs/tjm1000.en.md) · [See the official machine page](https://scmpack.com/en/machines/tjm1000)
 
+<a name="scm-mq630"></a>
+
 ### MQ630 Finished Pouch Die Cutting Machine
 
 Finished pouch die cutting machine for standard and shaped contours after bag making. Assess pouch geometry, tooling and tolerances for your MQ630 project.
@@ -38,6 +38,8 @@ See die cutting, transfer and outfeed after bag making, alongside finished pouch
 
 [Watch on YouTube · 0:40](https://www.youtube.com/watch?v=wPrB5hCRMlw) · [Machine details and specifications](docs/mq630.en.md) · [See the official machine page](https://scmpack.com/en/machines/mq630)
 
+<a name="scm-tjq1200"></a>
+
 ### TJQ1200 Web-Fed Hot Foil & Embossing Machine
 
 TJQ1200 processes roll-fed materials with hot foil; embossing and roll or sheet delivery are configured for the project. Listed materials include paper, nonwovens, film, leather and paper–plastic laminates, with gift wrap as one typical application. Select Standard, A or B around the material, artwork, registration and delivery requirements.
@@ -47,6 +49,8 @@ TJQ1200 processes roll-fed materials with hot foil; embossing and roll or sheet 
 See foil applied to paper and the metallic details on displayed samples in the light.
 
 [Watch on YouTube · 1:04](https://www.youtube.com/watch?v=6ZJ0e3SvLqU) · [Machine details and specifications](docs/tjq1200.en.md) · [See the official machine page](https://scmpack.com/en/machines/tjq1200)
+
+<a name="scm-fj-fjs1050"></a>
 
 ### FJ/FJS1050 Paper-Roll Rewinding & Packaging Machine
 
@@ -76,5 +80,9 @@ Share your material, target process and required configuration. We will confirm 
 - [Trial preparation](docs/sample-trial.en.md)
 - [Uneven hot foil results: what should you check first?](https://scmpack.com/en/resources/hot-foil-stamping-result-checklist)
 - [Material & Sample Testing](https://scmpack.com/en/material-testing)
+
+<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Inside SCM: factory and finishing applications" width="760"></a>
+
+[See factory footage · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
 
 [Company and contact](https://scmpack.com/en/contact) · [Compare all equipment](https://scmpack.com/en/machines)
