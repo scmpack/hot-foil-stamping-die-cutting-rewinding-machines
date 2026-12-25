@@ -7,16 +7,14 @@
 
 先看来料和目标成品，再选要补充的工序。胜昌设备适用于软包装卷材、已制好的成品袋和礼品纸卷的后道加工。
 
-<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="走进胜昌：工厂与加工应用" width="760"></a>
-
-[看胜昌工厂实拍 · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
-
 ## 按你的工序选设备
 
-- **TJM1000** · [软包装卷材要做卷对卷烫金或开窗？](tjm1000.zh-cn.md)
-- **MQ630** · [成品袋做好后，需要模切成异形轮廓？](mq630.zh-cn.md)
-- **TJQ1200** · [礼品纸需要做烫金或压纹？](tjq1200.zh-cn.md)
-- **FJ/FJS1050** · [礼品纸大卷要复卷成零售小卷并包装？](fj-fjs1050.zh-cn.md)
+- **TJM1000** · [软包装卷材要做卷对卷烫金或开窗？](#scm-tjm1000)
+- **MQ630** · [成品袋做好后，需要模切成异形轮廓？](#scm-mq630)
+- **TJQ1200** · [礼品纸需要做烫金或压纹？](#scm-tjq1200)
+- **FJ/FJS1050** · [礼品纸大卷要复卷成零售小卷并包装？](#scm-fj-fjs1050)
+
+<a name="scm-tjm1000"></a>
 
 ### 卷对卷烫金与开窗机 TJM1000
 
@@ -28,6 +26,8 @@ TJM1000用于软包装卷材烫金与开窗，标准配置为2组烫金＋1组�
 
 [在 YouTube 看实拍 · 0:45](https://www.youtube.com/watch?v=GH36h2Ll37M) · [查看设备详情和选型条件](tjm1000.zh-cn.md) · [查看官网产品页](https://scmpack.com/zh-cn/machines/tjm1000)
 
+<a name="scm-mq630"></a>
+
 ### 成品袋与异形袋模切机 MQ630
 
 MQ630 在制袋完成后对成品袋进行标准或异形轮廓模切，并支持废料收卷。请提供袋样、轮廓图、尺寸、公差、上料条件和模具要求，供技术团队评估。
@@ -38,6 +38,8 @@ MQ630 在制袋完成后对成品袋进行标准或异形轮廓模切，并支�
 
 [在 YouTube 看实拍 · 0:40](https://www.youtube.com/watch?v=wPrB5hCRMlw) · [查看设备详情和选型条件](mq630.zh-cn.md) · [查看官网产品页](https://scmpack.com/zh-cn/machines/mq630)
 
+<a name="scm-tjq1200"></a>
+
 ### 卷材烫金与压纹机 TJQ1200
 
 TJQ1200 用于卷材烫金，压纹及收卷或裁张按项目配置。材料范围包括纸张、无纺布、薄膜、皮革和纸塑复合卷材，礼品纸是典型应用之一；标准、A、B 版本需按材料、图案、套准和收料要求选择。
@@ -47,6 +49,8 @@ TJQ1200 用于卷材烫金，压纹及收卷或裁张按项目配置。材料范
 查看纸张烫金过程，以及陈列样品在光线下呈现的金属装饰细节。
 
 [在 YouTube 看实拍 · 1:04](https://www.youtube.com/watch?v=6ZJ0e3SvLqU) · [查看设备详情和选型条件](tjq1200.zh-cn.md) · [查看官网产品页](https://scmpack.com/zh-cn/machines/tjq1200)
+
+<a name="scm-fj-fjs1050"></a>
 
 ### 纸卷复卷与包装机 FJ/FJS1050
 
@@ -76,5 +80,9 @@ FJ/FJS1050 将礼品纸母卷加工为成品小卷，提供无芯、软芯、硬
 - [样品试验准备](sample-trial.zh-cn.md)
 - [烫金效果不稳定，应该先检查什么？](https://scmpack.com/zh-cn/resources/hot-foil-stamping-result-checklist)
 - [材料与样品测试](https://scmpack.com/zh-cn/material-testing)
+
+<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="走进胜昌：工厂与加工应用" width="760"></a>
+
+[看胜昌工厂实拍 · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
 
 [公司与联系方式](https://scmpack.com/zh-cn/contact) · [查看全部设备](https://scmpack.com/zh-cn/machines)

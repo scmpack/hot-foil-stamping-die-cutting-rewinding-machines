@@ -7,16 +7,14 @@
 
 Pilih mesin berdasarkan bahan masukan dan hasil akhir yang dibutuhkan. SCM memproduksi mesin finishing untuk bahan kemasan fleksibel berbentuk gulungan, kantong jadi, dan gulungan kertas kado.
 
-<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Di dalam SCM: pabrik dan aplikasi finishing" width="760"></a>
-
-[Lihat video pabrik SCM · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
-
 ## Pilih mesin sesuai proses
 
-- **TJM1000** · [Perlu hot stamping roll-to-roll atau pemotongan jendela untuk kemasan fleksibel?](tjm1000.id.md)
-- **MQ630** · [Perlu die cutting pada kantong jadi untuk menghasilkan bentuk khusus?](mq630.id.md)
-- **TJQ1200** · [Perlu hot stamping atau embossing untuk kertas kado?](tjq1200.id.md)
-- **FJ/FJS1050** · [Perlu menggulung ulang dan mengemas gulungan kertas kado siap jual?](fj-fjs1050.id.md)
+- **TJM1000** · [Perlu hot stamping roll-to-roll atau pemotongan jendela untuk kemasan fleksibel?](#scm-tjm1000)
+- **MQ630** · [Perlu die cutting pada kantong jadi untuk menghasilkan bentuk khusus?](#scm-mq630)
+- **TJQ1200** · [Perlu hot stamping atau embossing untuk kertas kado?](#scm-tjq1200)
+- **FJ/FJS1050** · [Perlu menggulung ulang dan mengemas gulungan kertas kado siap jual?](#scm-fj-fjs1050)
+
+<a name="scm-tjm1000"></a>
 
 ### Mesin Hot Stamping Roll-to-Roll TJM1000
 
@@ -28,6 +26,8 @@ Lihat proses foil dan pemotongan jendela pada bahan gulungan. Laminasi berikutny
 
 [Lihat di YouTube · 0:45](https://www.youtube.com/watch?v=GH36h2Ll37M) · [Detail dan spesifikasi mesin](tjm1000.id.md) · [Halaman produk resmi](https://scmpack.com/id/machines/tjm1000)
 
+<a name="scm-mq630"></a>
+
 ### Mesin Die Cutting Kantong Jadi MQ630
 
 Mesin die cutting kantong jadi MQ630 memotong kontur standar atau bentuk khusus setelah proses pembuatan kantong. Siapkan sampel kantong, gambar kontur, ukuran, toleransi, kondisi pengumpanan dan pisau potong untuk evaluasi teknis.
@@ -38,6 +38,8 @@ Lihat pemotongan, transfer dan keluaran setelah pembuatan kantong, serta sampel 
 
 [Lihat di YouTube · 0:40](https://www.youtube.com/watch?v=wPrB5hCRMlw) · [Detail dan spesifikasi mesin](mq630.id.md) · [Halaman produk resmi](https://scmpack.com/id/machines/mq630)
 
+<a name="scm-tjq1200"></a>
+
 ### TJQ1200 — Mesin Hot Stamping dan Emboss Bahan Gulungan
 
 TJQ1200 memproses hot stamping pada bahan gulungan; emboss serta keluaran gulungan atau lembaran ditentukan sesuai proyek. Material yang tercantum meliputi kertas, kain nonwoven, film, kulit, dan laminasi kertas–plastik; kertas kado merupakan salah satu contoh aplikasi. Pilih versi standar, A, atau B berdasarkan material, desain, register, dan kebutuhan keluaran.
@@ -47,6 +49,8 @@ TJQ1200 memproses hot stamping pada bahan gulungan; emboss serta keluaran gulung
 Lihat pengaplikasian foil pada kertas dan detail metalik sampel yang dipajang saat terkena cahaya.
 
 [Lihat di YouTube · 1:04](https://www.youtube.com/watch?v=6ZJ0e3SvLqU) · [Detail dan spesifikasi mesin](tjq1200.id.md) · [Halaman produk resmi](https://scmpack.com/id/machines/tjq1200)
+
+<a name="scm-fj-fjs1050"></a>
 
 ### FJ/FJS1050 — Mesin Penggulung Ulang dan Pengemas Kertas
 
@@ -76,5 +80,9 @@ Sampaikan bahan, proses yang dituju, dan konfigurasi yang dibutuhkan. Kami akan 
 - [Persiapan uji sampel](sample-trial.id.md)
 - [Hasil hot stamping tidak merata: apa yang diperiksa lebih dahulu?](https://scmpack.com/id/resources/hot-foil-stamping-result-checklist)
 - [Pengujian Bahan & Sampel](https://scmpack.com/id/material-testing)
+
+<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Di dalam SCM: pabrik dan aplikasi finishing" width="760"></a>
+
+[Lihat video pabrik SCM · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
 
 [Perusahaan dan kontak](https://scmpack.com/id/contact) · [Lihat semua mesin](https://scmpack.com/id/machines)

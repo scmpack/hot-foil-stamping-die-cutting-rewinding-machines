@@ -7,16 +7,14 @@
 
 Scegli la macchina in base al materiale in ingresso e al prodotto finito. SCM produce macchine per la finitura di imballaggi flessibili in bobina, buste già formate e carta regalo.
 
-<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Dentro SCM: fabbrica e applicazioni di finitura" width="760"></a>
-
-[Guarda il video della fabbrica · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
-
 ## Scegli la macchina per il tuo processo
 
-- **TJM1000** · [Devi stampare a caldo o creare finestre su imballaggi flessibili in bobina?](tjm1000.it.md)
-- **MQ630** · [Devi fustellare buste sagomate dopo la formatura?](mq630.it.md)
-- **TJQ1200** · [Devi stampare a caldo o goffrare carta regalo?](tjq1200.it.md)
-- **FJ/FJS1050** · [Devi ribobinare e confezionare rotoli di carta regalo per la vendita?](fj-fjs1050.it.md)
+- **TJM1000** · [Devi stampare a caldo o creare finestre su imballaggi flessibili in bobina?](#scm-tjm1000)
+- **MQ630** · [Devi fustellare buste sagomate dopo la formatura?](#scm-mq630)
+- **TJQ1200** · [Devi stampare a caldo o goffrare carta regalo?](#scm-tjq1200)
+- **FJ/FJS1050** · [Devi ribobinare e confezionare rotoli di carta regalo per la vendita?](#scm-fj-fjs1050)
+
+<a name="scm-tjm1000"></a>
 
 ### Macchina per stampa a caldo in bobina TJM1000
 
@@ -28,6 +26,8 @@ Osservate la stampa a caldo e l’apertura delle finestre sul materiale in bobin
 
 [Guarda su YouTube · 0:45](https://www.youtube.com/watch?v=GH36h2Ll37M) · [Dettagli e specifiche della macchina](tjm1000.it.md) · [Scheda prodotto ufficiale](https://scmpack.com/it/machines/tjm1000)
 
+<a name="scm-mq630"></a>
+
 ### Macchina per fustellatura di buste finite MQ630
 
 La MQ630 fustella profili standard o sagomati su buste già prodotte e riavvolge gli sfridi. Per la valutazione tecnica servono campioni, disegni del profilo, dimensioni, tolleranze e requisiti di alimentazione e attrezzaggio.
@@ -38,6 +38,8 @@ Osservate la fustellatura, il trasporto e l’uscita delle buste già formate, i
 
 [Guarda su YouTube · 0:40](https://www.youtube.com/watch?v=wPrB5hCRMlw) · [Dettagli e specifiche della macchina](mq630.it.md) · [Scheda prodotto ufficiale](https://scmpack.com/it/machines/mq630)
 
+<a name="scm-tjq1200"></a>
+
 ### TJQ1200 — Stampa a caldo e goffratura in bobina
 
 TJQ1200 lavora materiali in bobina con stampa a caldo; goffratura e uscita in bobina o fogli si definiscono per il progetto. I materiali elencati comprendono carta, tessuto non tessuto, film, pelle e accoppiati carta–plastica; la carta regalo è una delle applicazioni tipiche. Scegliete la versione Standard, A o B in base a materiale, grafica, registro e uscita richiesta.
@@ -47,6 +49,8 @@ TJQ1200 lavora materiali in bobina con stampa a caldo; goffratura e uscita in bo
 Osservate l’applicazione della lamina sulla carta e i dettagli metallici dei campioni esposti alla luce.
 
 [Guarda su YouTube · 1:04](https://www.youtube.com/watch?v=6ZJ0e3SvLqU) · [Dettagli e specifiche della macchina](tjq1200.it.md) · [Scheda prodotto ufficiale](https://scmpack.com/it/machines/tjq1200)
+
+<a name="scm-fj-fjs1050"></a>
 
 ### FJ/FJS1050 — Ribobinatura e confezionamento di rotoli di carta
 
@@ -76,5 +80,9 @@ Comunicate materiale, processo desiderato e configurazione richiesta. Confermere
 - [Preparazione delle prove](sample-trial.it.md)
 - [Stampa a caldo irregolare: da dove iniziare?](https://scmpack.com/it/resources/hot-foil-stamping-result-checklist)
 - [Prove su materiali e campioni](https://scmpack.com/it/material-testing)
+
+<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Dentro SCM: fabbrica e applicazioni di finitura" width="760"></a>
+
+[Guarda il video della fabbrica · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
 
 [Azienda e contatti](https://scmpack.com/it/contact) · [Vedi tutte le macchine](https://scmpack.com/it/machines)

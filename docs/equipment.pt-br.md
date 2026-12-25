@@ -7,16 +7,14 @@
 
 Escolha a máquina pelo material de entrada e pelo produto final desejado. A SCM fabrica máquinas de acabamento para bobinas de embalagem flexível, embalagens já formadas e papel de presente.
 
-<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Por dentro da SCM: fábrica e aplicações de acabamento" width="760"></a>
-
-[Veja a fábrica da SCM · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
-
 ## Escolha a máquina pelo processo
 
-- **TJM1000** · [Precisa de hot stamping bobina a bobina ou recorte de janela em embalagem flexível?](tjm1000.pt-br.md)
-- **MQ630** · [Precisa fazer corte de contorno após a formação da embalagem?](mq630.pt-br.md)
-- **TJQ1200** · [Precisa de hot stamping ou relevo no papel de presente?](tjq1200.pt-br.md)
-- **FJ/FJS1050** · [Precisa rebobinar e embalar rolos de papel de presente para o varejo?](fj-fjs1050.pt-br.md)
+- **TJM1000** · [Precisa de hot stamping bobina a bobina ou recorte de janela em embalagem flexível?](#scm-tjm1000)
+- **MQ630** · [Precisa fazer corte de contorno após a formação da embalagem?](#scm-mq630)
+- **TJQ1200** · [Precisa de hot stamping ou relevo no papel de presente?](#scm-tjq1200)
+- **FJ/FJS1050** · [Precisa rebobinar e embalar rolos de papel de presente para o varejo?](#scm-fj-fjs1050)
+
+<a name="scm-tjm1000"></a>
 
 ### Máquina de hot stamping em bobina TJM1000
 
@@ -28,6 +26,8 @@ Veja hot stamping e corte de janelas no material em bobina. A laminação poster
 
 [Assista no YouTube · 0:45](https://www.youtube.com/watch?v=GH36h2Ll37M) · [Detalhes e especificações da máquina](tjm1000.pt-br.md) · [Página oficial do produto](https://scmpack.com/pt-br/machines/tjm1000)
 
+<a name="scm-mq630"></a>
+
 ### Máquina de corte de contorno para embalagens prontas MQ630
 
 A MQ630 corta contornos convencionais ou especiais em embalagens já fabricadas, com rebobinamento dos resíduos. Envie amostras, desenho do contorno, dimensões, tolerâncias e requisitos de alimentação e ferramenta para a avaliação técnica.
@@ -38,6 +38,8 @@ Veja corte, transferência e saída após a fabricação dos sachês, junto com 
 
 [Assista no YouTube · 0:40](https://www.youtube.com/watch?v=wPrB5hCRMlw) · [Detalhes e especificações da máquina](mq630.pt-br.md) · [Página oficial do produto](https://scmpack.com/pt-br/machines/mq630)
 
+<a name="scm-tjq1200"></a>
+
 ### TJQ1200 — Hot stamping e relevo em bobina
 
 A TJQ1200 aplica hot stamping em materiais em bobina; o relevo e a saída em bobina ou folhas são definidos conforme o projeto. Os materiais listados incluem papel, não tecido, filme, couro e laminados de papel e plástico; papel de presente é uma das aplicações típicas. Escolha a versão padrão, A ou B conforme material, arte, registro e saída desejada.
@@ -47,6 +49,8 @@ A TJQ1200 aplica hot stamping em materiais em bobina; o relevo e a saída em bob
 Veja a aplicação de foil no papel e os detalhes metálicos das amostras expostas sob a luz.
 
 [Assista no YouTube · 1:04](https://www.youtube.com/watch?v=6ZJ0e3SvLqU) · [Detalhes e especificações da máquina](tjq1200.pt-br.md) · [Página oficial do produto](https://scmpack.com/pt-br/machines/tjq1200)
+
+<a name="scm-fj-fjs1050"></a>
 
 ### FJ/FJS1050 — Rebobinamento e embalagem de rolos de papel
 
@@ -76,5 +80,9 @@ Informe o material, a operação desejada e a configuração necessária. Confir
 - [Preparação para testes](sample-trial.pt-br.md)
 - [Hot stamping irregular: o que verificar primeiro?](https://scmpack.com/pt-br/resources/hot-foil-stamping-result-checklist)
 - [Testes de materiais e amostras](https://scmpack.com/pt-br/material-testing)
+
+<a href="https://www.youtube.com/watch?v=Sk-fbCYGByA"><img src="https://scmpack.com/media/company/scenes/scm-showroom-wide-v01.webp" alt="Por dentro da SCM: fábrica e aplicações de acabamento" width="760"></a>
+
+[Veja a fábrica da SCM · 2:11](https://www.youtube.com/watch?v=Sk-fbCYGByA) · [SCM YouTube](https://www.youtube.com/@scmpack)
 
 [Empresa e contato](https://scmpack.com/pt-br/contact) · [Ver todas as máquinas](https://scmpack.com/pt-br/machines)
